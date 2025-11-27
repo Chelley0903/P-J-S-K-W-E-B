@@ -1,0 +1,93 @@
+/* 
+    PJSK Fan Web Style Sheet (style.css)
+    Updated to include a background image on the body
+*/
+
+/* 
+    BODY STYLES:
+    Sets the overall background image, font, and ensures the content fills the screen.
+*/
+body {
+    font-family: sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    color: #333; /* Default text color, adjust if needed for contrast */
+
+    /* --- Background Image Properties --- */
+    /* REPLACE 'proseka_bg.jpg' with your image file name or a public URL */
+    background-image: url('bgblue.png'); 
+    
+    background-size: cover;          /* Makes the image cover the entire viewport */
+    background-attachment: fixed;    /* Fixes the image position during scrolling */
+    background-position: center;     /* Centers the background image */
+    background-repeat: no-repeat;    /* Prevents the image from tiling */
+    background-color: #f4f4f4;      /* Fallback color if the image doesn't load */
+}
+
+/* 
+    HEADER STYLES:
+    Semi-transparent background added for readability over the body background.
+*/
+header {
+    background-color: rgba(106, 13, 173, 0.85); /* Purple color with 85% opacity */
+    color: white;
+    padding: 1rem 0;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* 
+    NAVIGATION STYLES:
+    Solid background for clarity.
+*/
+nav {
+    background-color: #4a007a;
+    text-align: center;
+    padding: 0.5rem 0;
+}
+
+nav button {
+    background-color: #8c2eff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 0 5px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+nav button:hover {
+    background-color: #a76dff;
+}
+
+/* 
+    MAIN CONTENT AREA STYLES:
+    A semi-transparent white background (opacity 90%) ensures text is easy to read
+    regardless of the background image behind it.
+*/
+main#content {
+    padding: 2rem;
+    max-width: 900px;
+    margin: 2rem auto;
+    background: rgba(255, 255, 255, 0.9); /* Semi-transparent white overlay */
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3); /* Slightly stronger shadow */
+    min-height: 50vh; /* Ensures the content box has some height */
+}
+
+/* 
+    FOOTER STYLES:
+    Position changed to 'relative' so it sits naturally below the main content
+    when the content grows longer than one screen height.
+*/
+footer {
+    text-align: center;
+    padding: 1rem 0;
+    background-color: #333;
+    color: white;
+    /* Removed 'position: fixed' so it scrolls naturally */
+    width: 100%;
+    margin-top: 2rem; /* Adds space above the footer */
+}
